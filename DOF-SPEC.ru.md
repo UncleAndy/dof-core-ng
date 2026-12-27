@@ -310,13 +310,13 @@ $$
 | §9 | `R/system_dynamic_freedom_article.md`, `R/relative_growth_maximin.md` |
 | §§8, 10 | `R/tree_attention_focus/research_report.md`, `R/certificates/research_report.md`, `R/pair-certs/research_report.md` |
 
-Дополнения по `DOF-Science/RESEARCH-NG` в редакции `8e678f5`:
+Дополнения по [DOF-SCIENCE-NG](https://github.com/UncleAndy/dof-science-ng) в редакции `39bd7580d7`:
 
 | Разделы | Исследования |
 |---|---|
-| §10, §2.2 ядра | H22, `RESERACH-22-cluster-refinement/research.ru.md`, разделы 3–6 |
-| §4.1 | H23, `RESERACH-23-incompatibility-sources/research.ru.md`, §2 |
-| §7.1, §§1–3 ядра | H24, `RESERACH-24-post-collapse-legacy/research.ru.md`, §§1–3, 6 |
-| §7.1, §§1–3 ядра | H25, `RESERACH-25-generation-and-inheritance/research.ru.md`, §§1–4, 7.1 |
+| §10, §2.2 ядра | H22, `H22-cluster-refinement/research.ru.md`, разделы 3–6 |
+| §4.1 | H23, `H23-incompatibility-sources/research.ru.md`, §2 |
+| §7.1, §§1–3 ядра | H24, `H24-post-collapse-legacy/research.ru.md`, §§1–3, 6 |
+| §7.1, §§1–3 ядра | H25, `H25-generation-and-inheritance/research.ru.md`, §§1–4, 7.1 |
 
 Фильтр генеративности (§1), точки предотвращения (§4.2), проверка полноты (§§4.5–4.6) и порядок пересмотра решений (§8.4) — рабочие формулировки NG. Сценарий §11.3 иллюстрирует эти требования, а не задаёт правило вмешательства. Для следующей редакции остаётся определить способ проверки генеративности, критерии идентичности и защиты, признаки коллапса и способы проверки его причин, выбор общего эталона, границы существенной неопределённости и порядок разрешения конфликтов. Для каждого вычислительного профиля отдельно нужны область применимости, входные данные, гарантии и контрольные примеры.
